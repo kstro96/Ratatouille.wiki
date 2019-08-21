@@ -1,0 +1,2 @@
+# Diseño de pantallas 
+A partir del análisis de funcionalidades y de requisitos del sistema se procedió a realizar un bosquejo de las distintas pantallas a desarrollar. Esta pantallas presentadas en el archivo [Pantallas](https://github.com/kstro96/Ratatouille/blob/master/Docs/Version%201.0/Wireframes%20v1.0.pdf) son una primera aproximación a lo que es el diseño estético de la plataforma Ratatouille para distintas funcionalidades. Ahora bien, esta es la primera versión del diseño de pantallas realizadas en el software Adobe de diseño gráfico. 
