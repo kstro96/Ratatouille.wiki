@@ -1,4 +1,5 @@
 # Ratatouille
+### Anotación: El repositorio de desarrollo de la segunda entrega se encuentra en el link https://github.com/abelsantiagocortes/RatatouilleDev
 Ratatouille: Aplicación movil para el contacto de chefs con el público para el alquier de servicios de preparación de comidas en casa o la reserva en restaurantes de la ciudad.
 
 ### Objetivo: 
